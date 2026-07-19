@@ -11,7 +11,6 @@ This repo is that foundation — the **MySQL database design** for PageChecker.
 ## What's in this repo
 
 * **`PageChecker\_Full.sql`** — the full schema (all tables, keys, relationships)
-* **`intro\_pageChecker.mp4`** — this is the introduction vedio
 * **`PageChecker\_ER\_Diagram.png`** — visual ER diagram of the database
 * **`PageChecker\_Database\_Schema.xlsx`** — data dictionary and table relationships
 * **`PageChecker\_informations.xlsx`** — scoring formulas and worked examples
